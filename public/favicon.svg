@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#1D1D1F"/>
+  <!-- Video Bookmark Emblem -->
+  <path d="M20 18C17.7909 18 16 19.7909 16 22V44C16 45.3512 17.5147 46.136 18.618 45.3582L32 35.9121L45.382 45.3582C46.4853 46.136 48 45.3512 48 44V22C48 19.7909 46.2091 18 44 18H20Z" fill="#FFFFFF"/>
+  <polygon points="28,24 40,31 28,38" fill="#1D1D1F"/>
+</svg>
